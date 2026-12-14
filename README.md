@@ -4,8 +4,6 @@ A real-time webcam drowsiness and blink detector built with Python, OpenCV, and 
 
 ## Team
 - Jaffar Almahoozi
-- Mohamad Alghamdi
-- Jasim Alfadhli
 
 ## How It Works
 - **Face & Eye Tracking:** Uses MediaPipe Face Mesh (468 landmarks) to grab 6 key points around each eye.
